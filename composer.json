@@ -2,7 +2,11 @@
     "name": "se7enxweb/ezmigrationbundle",
     "type": "symfony-bundle",
     "description": "7x Exponential-eZ Migration Bundle (From Kaliop)",
-    "keywords": ["migrations", "database", "ezpublish"],
+    "keywords": [
+        "migrations",
+        "database",
+        "ezpublish"
+    ],
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -24,13 +28,12 @@
     "require": {
         "php": ">=5.6",
         "ext-pdo": "*",
-        "se7enxweb/ezpublish-kernel": ">=5.4|>=2014.11",
         "mtdowling/jmespath.php": "2.*",
-        "nikic/php-parser": "^2.0 || ^3.0 || ^4.0",
+        "nikic/php-parser": "^2.0 || ^3.0 || ^4.0 || ^5.0",
         "symfony/process": "*",
-        "symfony/swiftmailer-bundle": "*",
         "symfony/validator": "*",
-        "symfony/var-dumper": "*"
+        "symfony/var-dumper": "*",
+        "ezsystems/ezpublish-kernel": "^1.0 || >=5.4"
     },
     "require-dev": {
         "mikey179/vfsstream": "~1.2.0",
@@ -45,10 +48,12 @@
     },
     "conflict": {
         "se7enxweb/tagsbundle": "1.*",
-        "se7enxweb/ezpublish-kernel": "6.7.3"
+        "ezsystems/ezpublish-kernel": "6.7.3"
     },
     "autoload": {
-        "psr-4": { "Kaliop\\eZMigrationBundle\\": "" }
+        "psr-4": {
+            "Kaliop\\eZMigrationBundle\\": ""
+        }
     },
     "_comment::travis": "the following section is needed to insure that eZPublish 5 can be built on travis, using the custom directory structure where it is not in the root folder",
     "extra": {
